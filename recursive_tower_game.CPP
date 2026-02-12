@@ -1,3 +1,5 @@
+#include<stdio.h>
+
 void tower(int n, char s , char a , char d )
 {
     // Base case
@@ -25,3 +27,4 @@ int main()
     tower(n, 'A', 'B', 'C');
     return 0;
 }
+
